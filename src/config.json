@@ -1,0 +1,7 @@
+{
+  "input_folder": "Screenshots",
+  "output_folder": "output",
+  "archive_folder": "archive",
+  "batch_time_window_minutes": 2,
+  "pdf_filename_format": "screenshots_%Y-%m-%d_%H-%M-%S.pdf"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "auto-screenshot-pdf",
+  "version": "1.0.0",
+  "description": "Automatically batch and convert screenshots to PDF",
+  "type": "automation",
+  "language": "python",
+  "created": "2025-12-07"
+}

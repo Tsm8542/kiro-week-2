@@ -1,0 +1,9 @@
+{
+  "specVersion": "1.0",
+  "features": [
+    "auto-screenshot-pdf"
+  ],
+  "language": "python",
+  "framework": "watchdog",
+  "testFramework": "pytest"
+}
